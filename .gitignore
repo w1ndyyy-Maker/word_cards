@@ -1,0 +1,21 @@
+# 运行时词库，不提交个人学习数据
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境和测试缓存
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.test-temp/
+
+# 编辑器与操作系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
